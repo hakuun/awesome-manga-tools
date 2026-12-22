@@ -32,6 +32,7 @@ Zero-install web tools for translating individual manga pages, long vertical web
 
 - [MangaFluent Online Translator](https://mangafluent.com/online-manga-translator) — Browser-based manga and webtoon image translator (up to 60 pages per batch, zero watermarks).
 - [MangaFluent CBZ/ZIP Translator](https://mangafluent.com/translate-cbz-manga) — Translates `.cbz` and `.zip` comic archives directly in the browser with local extraction and re-packaging.
+- [Manju](https://manju.pro) — Browser-based manga, manhwa and comic translator. Erases the original text, restores the artwork and letters the translation back into the bubbles; PDF, CBZ and ZIP chapters on the paid plan. *(Freemium — first page free without an account)*
 
 ---
 
