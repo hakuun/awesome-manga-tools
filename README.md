@@ -57,6 +57,7 @@ Apps and media servers for organizing and reading downloaded `.cbz`, `.cbr`, and
 - [Komga](https://komga.org) — Free, open-source media server for comics, manga, BDs, magazines, and eBooks with a web reader and OPDS support.
 - [Kavita](https://www.kavitareader.com) — Fast, cross-platform, self-hosted reading server for manga, comics, and light novels.
 - [YACReader](https://www.yacreader.com) — Cross-platform comic reader and library manager for Windows, macOS, Linux, and iOS.
+- [AutoWebtoon](https://autowebtoon.com/index-en.html) — Hands-free reader for official Naver Webtoon, WEBTOON, and KakaoPage episodes that stops on each panel and waits longer when there is more text. Chrome, Firefox, iPhone (Safari), and Android. *(Freemium)*
 
 ---
 
