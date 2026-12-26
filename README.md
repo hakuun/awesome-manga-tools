@@ -44,7 +44,7 @@ Self-hosted and desktop pipelines for users with a local GPU or custom scanlatio
 - [Mokuro](https://github.com/kha-white/mokuro) — Generates selectable HTML text overlays over manga pages so you can read raw volumes in a browser with pop-up dictionaries like Yomitan.
 - [Manga OCR](https://github.com/kha-white/manga-ocr) — High-accuracy open-source OCR model specifically trained on Japanese manga text (vertical text, furigana, varied fonts).
 - [Poricom](https://github.com/bluaxees/Poricom) — Lightweight desktop GUI wrapper around `manga-ocr` for quick area-selection OCR while reading raw manga.
-
+- [Manga Studio](https://github.com/Yigit-Y34/Manga-Studio) — Local-first Python/Streamlit manga translation, cleaning, and typesetting studio with multi-engine OCR (RapidOCR/EasyOCR/Manga-OCR), LaMa ONNX/PyTorch/Telea inpainting, dynamic series glossaries, and bilingual English/Turkish UI.
 ---
 
 ## Comic Readers & Self-Hosted Servers
