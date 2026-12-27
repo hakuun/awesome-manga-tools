@@ -68,6 +68,7 @@ Essential tools for readers using raw Japanese or Korean manga as immersion mate
 - [Jisho](https://jisho.org) — Fast Japanese-English dictionary with radical, kanji, and sentence lookup.
 - [Ichiran](https://ichi.moe) — Japanese morphological analyzer and sentence breakdown tool for tricky colloquial manga dialogue.
 - [Anki](https://apps.ankiweb.net) — Spaced-repetition flashcard app widely used for mining vocabulary directly from raw manga chapters.
+- [KanaPanel](https://kanapanel.com) — Open-source reader for low-vision readers and Japanese learners that shows one panel at a time with large, word-spaced kana, tap-to-look-up words, and Anki export.
 
 ---
 
