@@ -57,6 +57,7 @@ Apps and media servers for organizing and reading downloaded `.cbz`, `.cbr`, and
 - [Komga](https://komga.org) — Free, open-source media server for comics, manga, BDs, magazines, and eBooks with a web reader and OPDS support.
 - [Kavita](https://www.kavitareader.com) — Fast, cross-platform, self-hosted reading server for manga, comics, and light novels.
 - [YACReader](https://www.yacreader.com) — Cross-platform comic reader and library manager for Windows, macOS, Linux, and iOS.
+- [Yomi](https://github.com/hmodymac8-droid/yomi-manga-manhwa-reader) — Desktop manga, manhwa, and manhua reader for Windows and Linux that combines many sites in one catalog, with offline downloads, CBZ export, and optional in-place speech bubble translation. *(Free for noncommercial use, source available)*
 
 ---
 
